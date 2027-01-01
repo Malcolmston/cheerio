@@ -11,7 +11,7 @@ engine. There are **no third-party dependencies** (not even
 ## Install
 
 ```sh
-go get github.com/malcolmston/cheerio
+go get goported.com/cheerio
 ```
 
 Requires Go 1.24 or newer.
@@ -24,7 +24,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/malcolmston/cheerio"
+	"goported.com/cheerio"
 )
 
 func main() {

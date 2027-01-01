@@ -1,3 +1,3 @@
-module github.com/malcolmston/cheerio
+module goported.com/cheerio
 
 go 1.24.7

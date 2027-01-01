@@ -10,7 +10,7 @@ export const NODE_ACCENT = '#8cc84b';
 
 export const CHEERIO: Lib = {
   id:"cheerio", name:"cheerio", icon:'<i class="fa-solid fa-sitemap"></i>', accent:"#ff7a45",
-  pkg:"github.com/malcolmston/cheerio", node:"cheeriojs/cheerio",
+  pkg:"goported.com/cheerio", node:"cheeriojs/cheerio",
   repo:"https://github.com/malcolmston/cheerio", docs:"https://malcolmston.github.io/cheerio/",
   tagline:"HTML parsing and jQuery-style traversal for Go.",
   blurb:"A dependency-free, standard-library-only Go take on the Node.js cheerio package: tolerant HTML "+
@@ -18,7 +18,7 @@ export const CHEERIO: Lib = {
     "tokenizer and tree-construction parser, a CSS selector engine, and the Selection API — with no cgo and "+
     "no third-party code, not even golang.org/x/net. Load never fails: malformed markup is recovered the way "+
     "a browser would into a *Node tree, then Find returns an ordered, de-duplicated Selection you can filter, "+
-    "traverse, read and lightly mutate. The import path is github.com/malcolmston/cheerio and the package is "+
+    "traverse, read and lightly mutate. The import path is goported.com/cheerio and the package is "+
     "named cheerio.",
   tags:["Load()","CSS selectors","jQuery-style API","own tokenizer","tree builder",":nth-child","combinators","zero deps"],
   features:[
@@ -50,7 +50,7 @@ $('li').each((i, el) => console.log(i, $(el).text()));
 // Attribute access.
 console.log($('a').attr('href')); // /go`,
   go_code:
-`import "github.com/malcolmston/cheerio"
+`import "goported.com/cheerio"
 
 doc := cheerio.Load(\`
   <ul id="fruit">

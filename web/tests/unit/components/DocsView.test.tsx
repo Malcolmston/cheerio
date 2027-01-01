@@ -5,10 +5,10 @@ import type { DocIndex } from 'go-ui';
 
 // A minimal DocIndex the stubbed fetch returns for DocsApp's doc.json request.
 const DOC_INDEX: DocIndex = {
-  module: 'github.com/malcolmston/cheerio',
+  module: 'goported.com/cheerio',
   packages: [
     {
-      importPath: 'github.com/malcolmston/cheerio',
+      importPath: 'goported.com/cheerio',
       name: 'cheerio',
       synopsis: 'Package cheerio is a standard-library-only HTML parsing and traversal library for Go.',
       doc: 'Package cheerio is a standard-library-only HTML parsing and traversal library for Go.',

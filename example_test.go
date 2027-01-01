@@ -3,7 +3,7 @@ package cheerio_test
 import (
 	"fmt"
 
-	"github.com/malcolmston/cheerio"
+	"goported.com/cheerio"
 )
 
 func Example() {
